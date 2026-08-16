@@ -1,0 +1,1 @@
+/* QR placeholder: intentionally dependency-free. A QR canvas renderer can be added without changing the data model. */

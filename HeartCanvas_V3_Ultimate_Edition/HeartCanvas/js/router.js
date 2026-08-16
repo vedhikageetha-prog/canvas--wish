@@ -1,0 +1,1 @@
+window.HCRouter={go(url){location.href=url}};

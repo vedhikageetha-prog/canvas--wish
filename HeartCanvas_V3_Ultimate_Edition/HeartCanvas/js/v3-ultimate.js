@@ -1,0 +1,1 @@
+let lh=0;document.addEventListener('mousemove',e=>{let n=Date.now();if(n-lh<80)return;lh=n;let h=document.createElement('div');h.className='cursor-heart';h.style.left=e.clientX+'px';h.style.top=e.clientY+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),1400);});

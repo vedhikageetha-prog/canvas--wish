@@ -1,0 +1,1 @@
+window.HCValidation={required(v){return String(v||"").trim().length>0}};

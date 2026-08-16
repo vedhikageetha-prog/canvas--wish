@@ -1,0 +1,1 @@
+window.HCAudio={play(el){if(el)el.play()},pause(el){if(el)el.pause()}};

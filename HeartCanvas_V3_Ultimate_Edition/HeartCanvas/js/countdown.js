@@ -1,0 +1,1 @@
+window.HCCountdown={until(date,cb){const tick=()=>{const d=Math.max(0,new Date(date)-Date.now());cb({days:Math.floor(d/864e5),hours:Math.floor(d/36e5)%24,minutes:Math.floor(d/6e4)%60,seconds:Math.floor(d/1e3)%60})};tick();return setInterval(tick,1000)}};

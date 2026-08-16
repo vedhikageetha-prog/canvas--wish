@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gift Builder — HeartCanvas</title>
+<link rel="stylesheet" href="css/reset.css"><link rel="stylesheet" href="css/variables.css"><link rel="stylesheet" href="css/global.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/responsive.css"><link rel="stylesheet" href="css/builder.css"></head>
+<body><header class="site-header"><a class="brand" href="index.html"><span>♡</span> HeartCanvas</a><a class="btn btn-ghost" href="occasions.html">Change occasion</a></header>
+<main class="builder-shell section"><div class="builder-top"><div><p class="eyebrow">GIFT BUILDER</p><h1>Build the feeling.</h1></div><span id="saveStatus" class="save-status">Ready</span></div>
+<div class="progress"><span id="progressBar"></span></div>
+<div id="stepNav" class="step-nav"></div><form id="giftForm" novalidate>
+<section class="builder-step" data-step="1"><h2>Basic information</h2><p class="muted">Start with the people and the moment.</p>
+<label>Sender name<input id="senderName" required></label><label>Receiver name<input id="receiverName" required></label>
+<label>Occasion<select id="occasion"></select></label><label>Relationship<input id="relationship" placeholder="Best friend, partner, mom..."></label>
+<label>Gift title<input id="title" placeholder="A little something for you"></label><label>Opening greeting<textarea id="greeting" rows="3" placeholder="Hey you..."></textarea></label></section>
+<section class="builder-step" data-step="2" hidden><h2>Letters & messages</h2>
+<label>Short message<textarea id="short" rows="3"></textarea></label><label>Personal letter<textarea id="letter" rows="7"></textarea></label>
+<label>Appreciation reasons<textarea id="appreciation" rows="5" placeholder="One reason per line"></textarea></label><label>Promises<textarea id="promises" rows="5" placeholder="One promise per line"></textarea></label><label>Special memories<textarea id="memories" rows="5"></textarea></label><label>Open-when cards<textarea id="openWhen" rows="5" placeholder="Happy: You deserve this smile.&#10;Missing me: Look at the stars."></textarea></label></section>
+<section class="builder-step" data-step="3" hidden><h2>Photos & media</h2>
+<label>Cover photo<input id="cover" type="file" accept="image/*"></label><label>Gallery photos<input id="gallery" type="file" accept="image/*" multiple></label><label>YouTube music URL<input id="audio" type="url" placeholder="https://www.youtube.com/watch?v=..."></label><label>Optional video URL<input id="video" type="url"></label><p class="hint">Images are kept locally in your browser. Large media may make shareable links too large.</p><div id="mediaPreview" class="media-preview"></div></section>
+<section class="builder-step" data-step="4" hidden><h2>Dates & memories</h2>
+<label>Birthday date<input id="birthday" type="date"></label><label>Anniversary date<input id="anniversary" type="date"></label><label>Relationship start<input id="relationshipStart" type="date"></label><label>First meeting<input id="firstMeeting" type="date"></label><label>Countdown date<input id="countdown" type="datetime-local"></label><label>Timeline memories<textarea id="timeline" rows="5" placeholder="2020 — We met&#10;2023 — Our favorite trip"></textarea></label></section>
+<section class="builder-step" data-step="5" hidden><h2>Design</h2><div class="control-grid">
+<label>Theme<select id="theme"><option value="moonlight">Moonlight</option><option value="soft-bloom">Soft Bloom</option><option value="golden-memory">Golden Memory</option><option value="paper-letter">Paper Letter</option><option value="aurora">Aurora</option><option value="sunset">Sunset</option><option value="midnight">Midnight</option><option value="cloud-garden">Cloud Garden</option></select></label>
+<label>Primary color<input id="primaryColor" type="color" value="#8b5cf6"></label><label>Secondary color<input id="secondaryColor" type="color" value="#f0abfc"></label>
+<label>Font<select id="font"><option>Inter</option><option>Georgia</option><option>Arial</option><option>Trebuchet MS</option></select></label><label>Background<select id="background"><option value="gradient">Gradient</option><option value="plain">Plain</option><option value="stars">Stars</option></select></label>
+<label>Card style<select id="cardStyle"><option>Glass</option><option>Soft</option><option>Paper</option></select></label><label>Button style<select id="buttonStyle"><option>Rounded</option><option>Pill</option><option>Minimal</option></select></label><label>Animation<select id="animation"><option>Gentle</option><option>Dreamy</option><option>Celebration</option><option>Calm</option></select></label></div>
+<div class="mode-row"><label><input type="radio" name="mode" value="light" checked> Light</label><label><input type="radio" name="mode" value="dark"> Dark</label></div></section>
+<section class="builder-step" data-step="6" hidden><h2>Review</h2><div id="review" class="review-card"></div></section>
+<div class="builder-actions"><button type="button" id="prev" class="btn btn-ghost">Back</button><button type="button" id="next" class="btn btn-primary">Next</button><button type="button" id="create" class="btn btn-secondary" hidden>Create Gift</button></div>
+</form></main>
+<script src="data/occasions.js"></script><script src="data/themes.js"></script><script src="js/config.js"></script><script src="js/storage.js"></script><script src="js/media.js"></script><script src="js/state.js"></script><script src="js/builder.js"></script><script src="js/premium-effects.js"></script></body></html>

@@ -1,0 +1,8 @@
+
+:root{--primary:#a855f7}
+body{font-size:14px}
+.glass-btn{background:rgba(255,255,255,.12);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.2);padding:12px 24px;border-radius:16px}
+.cursor-heart{position:fixed;width:14px;height:14px;background:#ff4fd8;transform:rotate(45deg);pointer-events:none;animation:heartFade 1.5s forwards}
+.cursor-heart:before,.cursor-heart:after{content:"";position:absolute;width:14px;height:14px;border-radius:50%;background:#ff4fd8}
+.cursor-heart:before{top:-7px}.cursor-heart:after{left:-7px}
+@keyframes heartFade{to{opacity:0;transform:rotate(45deg) translateY(-40px) scale(.3)}}

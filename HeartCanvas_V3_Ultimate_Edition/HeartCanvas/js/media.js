@@ -1,0 +1,1 @@
+window.HCMedia={readImage(file,max=1400){return new Promise((resolve,reject)=>{if(!file||!file.type.startsWith("image/"))return reject(new Error("Please select an image."));if(file.size>8*1024*1024)return reject(new Error("Image must be smaller than 8 MB."));const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(file)})}};

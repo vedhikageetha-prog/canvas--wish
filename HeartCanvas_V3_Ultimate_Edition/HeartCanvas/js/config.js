@@ -1,0 +1,1 @@
+window.HEART_CONFIG={name:"HeartCanvas",maxShareBytes:28000,draftKey:"heartcanvas-draft-v1"};

@@ -1,0 +1,7 @@
+body{font-size:14px;background:radial-gradient(circle at top,#3b136b,#12051f 60%,#05010a);}
+.glass-btn,.btn{backdrop-filter:blur(18px);background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:18px}
+.cursor-heart{position:fixed;width:16px;height:16px;background:#ff5ad9;transform:rotate(45deg);pointer-events:none;animation:hf 1.4s forwards;z-index:99999}
+.cursor-heart:before,.cursor-heart:after{content:'';position:absolute;width:16px;height:16px;border-radius:50%;background:inherit}
+.cursor-heart:before{top:-8px}.cursor-heart:after{left:-8px}
+@keyframes hf{to{opacity:0;transform:translateY(-40px) rotate(45deg) scale(.2)}}
+</style>

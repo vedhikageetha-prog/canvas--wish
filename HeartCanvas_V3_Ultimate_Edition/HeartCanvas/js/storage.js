@@ -1,0 +1,1 @@
+window.HCStorage={save(data){try{localStorage.setItem(HEART_CONFIG.draftKey,JSON.stringify(data));return true}catch(e){return false}},load(){try{return JSON.parse(localStorage.getItem(HEART_CONFIG.draftKey)||"null")}catch(e){return null}},clear(){localStorage.removeItem(HEART_CONFIG.draftKey)}};

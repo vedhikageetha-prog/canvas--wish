@@ -1,0 +1,9 @@
+window.HEART_THEMES={
+moonlight:{primary:"#8b5cf6",secondary:"#f0abfc",background:"#0d0b16",surface:"rgba(255,255,255,.08)",text:"#f8f7ff"},
+"soft-bloom":{primary:"#e879a9",secondary:"#fbcfe8",background:"#24131d",surface:"rgba(255,255,255,.08)",text:"#fff7fb"},
+"golden-memory":{primary:"#d6a84f",secondary:"#ffe5a3",background:"#1c170d",surface:"rgba(255,255,255,.08)",text:"#fff9e9"},
+"paper-letter":{primary:"#9b6b43",secondary:"#ead6bd",background:"#211b16",surface:"rgba(255,255,255,.07)",text:"#fff9f0"},
+aurora:{primary:"#22c55e",secondary:"#67e8f9",background:"#071616",surface:"rgba(255,255,255,.07)",text:"#efffff"},
+sunset:{primary:"#fb7185",secondary:"#fdba74",background:"#21100f",surface:"rgba(255,255,255,.08)",text:"#fff8f3"},
+midnight:{primary:"#60a5fa",secondary:"#c4b5fd",background:"#070b18",surface:"rgba(255,255,255,.07)",text:"#f4f7ff"},
+"cloud-garden":{primary:"#7dd3fc",secondary:"#bbf7d0",background:"#0b1818",surface:"rgba(255,255,255,.07)",text:"#f1fffb"}};
